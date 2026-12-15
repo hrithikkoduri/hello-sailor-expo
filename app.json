@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Hello from Sailor",
+    "slug": "hello-sailor-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "hello-sailor-expo",
+    "plugins": ["expo-font"],
+    "splash": {
+      "backgroundColor": "#fdf6ee"
+    }
+  }
+}
