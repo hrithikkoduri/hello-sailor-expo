@@ -15,11 +15,12 @@ pnpm install
 ## Start it
 
 ```sh
-pnpm exec expo start --tunnel
+pnpm exec expo start --tunnel ngrok
 ```
 
 The tunnel lets a phone on another network reach the dev server. Expo prints a
-QR code and an `exp://` URL in the terminal.
+QR code in the terminal. Use `--tunnel ngrok`: the default Expo tunnel needs an
+Expo account login, and `--tunnel` alone fails without one.
 
 ## Open it in Expo Go
 
